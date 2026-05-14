@@ -1,0 +1,17 @@
+tarefa,tecnica,entrada,resposta,esperado,acuracia
+classificacao_sentimento,zero_shot,Produto excelente,"{'error': ""model 'gpt-oss:120b' not found""}",POSITIVO,False
+classificacao_sentimento,few_shot,Produto excelente,"{'error': ""model 'gpt-oss:120b' not found""}",POSITIVO,False
+classificacao_sentimento,chain_of_thought,Produto excelente,"{'error': ""model 'gpt-oss:120b' not found""}",POSITIVO,False
+classificacao_sentimento,role_prompting,Produto excelente,"{'error': ""model 'gpt-oss:120b' not found""}",POSITIVO,False
+classificacao_sentimento,zero_shot,Produto horrível,"{'error': ""model 'gpt-oss:120b' not found""}",NEGATIVO,False
+classificacao_sentimento,few_shot,Produto horrível,"{'error': ""model 'gpt-oss:120b' not found""}",NEGATIVO,False
+classificacao_sentimento,chain_of_thought,Produto horrível,"{'error': ""model 'gpt-oss:120b' not found""}",NEGATIVO,False
+classificacao_sentimento,role_prompting,Produto horrível,"{'error': ""model 'gpt-oss:120b' not found""}",NEGATIVO,False
+extracao_dados,zero_shot,Notebook Dell de R$3500 com tela quebrada,"{'error': ""model 'gpt-oss:120b' not found""}","{'produto': 'Notebook Dell', 'preco': 'R$3500', 'defeito': 'tela quebrada'}",False
+extracao_dados,few_shot,Notebook Dell de R$3500 com tela quebrada,"{'error': ""model 'gpt-oss:120b' not found""}","{'produto': 'Notebook Dell', 'preco': 'R$3500', 'defeito': 'tela quebrada'}",False
+extracao_dados,chain_of_thought,Notebook Dell de R$3500 com tela quebrada,"{'error': ""model 'gpt-oss:120b' not found""}","{'produto': 'Notebook Dell', 'preco': 'R$3500', 'defeito': 'tela quebrada'}",False
+extracao_dados,role_prompting,Notebook Dell de R$3500 com tela quebrada,"{'error': ""model 'gpt-oss:120b' not found""}","{'produto': 'Notebook Dell', 'preco': 'R$3500', 'defeito': 'tela quebrada'}",False
+sumarizacao_review,zero_shot,Produto chegou rápido e funciona bem.,"{'error': ""model 'gpt-oss:120b' not found""}",Cliente satisfeito com entrega e funcionamento.,False
+sumarizacao_review,few_shot,Produto chegou rápido e funciona bem.,"{'error': ""model 'gpt-oss:120b' not found""}",Cliente satisfeito com entrega e funcionamento.,False
+sumarizacao_review,chain_of_thought,Produto chegou rápido e funciona bem.,"{'error': ""model 'gpt-oss:120b' not found""}",Cliente satisfeito com entrega e funcionamento.,False
+sumarizacao_review,role_prompting,Produto chegou rápido e funciona bem.,"{'error': ""model 'gpt-oss:120b' not found""}",Cliente satisfeito com entrega e funcionamento.,False

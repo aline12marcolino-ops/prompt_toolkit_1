@@ -1,0 +1,30 @@
+{
+  "classificacao_sentimento": [
+    {
+      "input": "Produto excelente",
+      "esperado": "POSITIVO"
+    },
+    {
+      "input": "Produto horrível",
+      "esperado": "NEGATIVO"
+    }
+  ],
+
+  "extracao_dados": [
+    {
+      "input": "Notebook Dell de R$3500 com tela quebrada",
+      "esperado": {
+        "produto": "Notebook Dell",
+        "preco": "R$3500",
+        "defeito": "tela quebrada"
+      }
+    }
+  ],
+
+  "sumarizacao_review": [
+    {
+      "input": "Produto chegou rápido e funciona bem.",
+      "esperado": "Cliente satisfeito com entrega e funcionamento."
+    }
+  ]
+}
